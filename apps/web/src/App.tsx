@@ -1,10 +1,7 @@
+import { AppRoutes } from "./app/router/AppRoutes";
+
 function App() {
-  return (
-    <div>
-      <h1>HireHub AI</h1>
-      <p>AI Powered Career Platform</p>
-    </div>
-  );
+  return <AppRoutes />;
 }
 
 export default App;
